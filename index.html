@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería de Arte</title>
+
+  <style>
+    :root {
+      --bg: #fdf6f0;
+      --text: #2b2b2b;
+      --primary: #c0392b;
+      --card: #ffffff;
+      --border: #ddd;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Poppins", Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    /* ENCABEZADO */
+    header {
+      background: var(--primary);
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 18px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.3rem;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 12px;
+      font-weight: 500;
+    }
+    nav a:hover, nav a.active {
+      text-decoration: underline;
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding: 60px 20px 40px;
+      background: #f9ecec;
+    }
+    .hero h2 {
+      color: var(--primary);
+      font-size: 1.8rem;
+    }
+    .hero button {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .hero button:hover {
+      background: #a93226;
+    }
+
+    /* CONTENEDOR GENERAL */
+    .contenedor {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    h3 {
+      color: var(--primary);
+      margin-top: 40px;
+    }
+
+    /* GALERÍA */
+    .grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      text-align: center;
+      padding: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    .card img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    /* CONTACTO */
+    .contacto {
+      background: #fbeaea;
+      border-radius: 10px;
+      padding: 20px;
+      margin-top: 30px;
+    }
+    .contacto p {
+      margin: 6px 0;
+    }
+
+    /* PIE DE PÁGINA */
+    footer {
+      text-align: center;
+      background: var(--primary);
+      color: #fff;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header>
+    <h1>🎨 Galería de Arte</h1>
+    <nav>
+      <a class="active" href="#inicio">Inicio</a>
+      <a href="#galeria">Obras</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- INICIO -->
+  <section id="inicio" class="hero">
+    <h2>Bienvenidos al mundo del arte</h2>
+    <p>Explora las obras más famosas y deja que el arte despierte tu imaginación.</p>
+    <button onclick="mostrarMensaje()">Ver mensaje</button>
+  </section>
+
+  <!-- GALERÍA -->
+  <main id="galeria" class="contenedor">
+    <h3>🖼 contruciones famosas</h3>
+    <div class="grid">
+      <article class="card">
+        <img src="css/js/img/descarga.jpeg" alt="petra jordania">
+        <h4>petra jordania</h4>
+        <p>ciudad con más de 2.300 años </p>
+      </article>
+
+      <article class="card">
+        <img src="css/js/img/unnamed (1).jpg" alt="machu picchu">
+        <h4>machu picchu</h4>
+        <p>abandonado gradualmente alrededor del año \(1530\). </p>
+      </article>
+
+      <article class="card">
+        <img src="css/js/img/unnamed.jpg" alt="La Santa Cena">
+        <h4>chichn itza</h4>
+        <p>fue fundado alrededor del año 525 d.C. </p>
+      </article>
+    </div>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto">
+      <h3>📞 Contáctanos</h3>
+      <p><strong>Teléfono:</strong> ‪+503 2222-3333‬</p>
+      <p><strong>Dirección:</strong> Calle Cultura #45, San Salvador</p>
+      <p><strong>Correo:</strong> info@galeriadearte.com</p>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    © 2025 · Proyecto Educativo de Arte
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    function mostrarMensaje() {
+      alert("El arte nos enseña a mirar el mundo con otros ojos 🎨✨");
+    }
+  </script>
+</body>
+</html>
